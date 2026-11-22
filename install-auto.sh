@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # ============================================================================
-# MoviVIP Network — Auto-instalador universal  (v10.1.9)
+# MoviVIP Network — Auto-instalador universal  (v10.1.10)
 # Detecta arquitectura, descarga el instalador correcto y lo ejecuta.
 # Generado por cmd/stup. No editar a mano.
 #
@@ -10,25 +10,25 @@
 # ============================================================================
 set -euo pipefail
 
-MV_VERSION="10.1.9"
+MV_VERSION="10.1.10"
 BASE="https://raw.githubusercontent.com/studioanime977/MoviVIPNetwork/main/stubs"
 
 declare -A MV_SHA=(
-  [setup-linux-amd64]="4fb82e31564517a5c3ac51f918d8df4131033d8c5c6e7e7d1cfc51c1bcd3a95d"
-  [setup-linux-arm64]="a6ee2693d9ad86da4020cd03eb690f80ebacff88e0116be42f398649f63696a7"
-  [setup-linux-armv7]="f7667cbe6a82db76f5c01512c1f34d41168709f035137edc021387825fdc74c8"
-  [setup-linux-armv6]="b6ec2aefa08b5a317d7175d62239818da32a9e9477fb70257a8ed65bf984ca8e"
-  [setup-linux-armv5]="f9e2d860747b45fc479d3dbe4591bf06c089aa1ed20fe6e0bf381232de8e864f"
-  [setup-linux-386]="fff7449a2e79d0fdbc5eb4a4b010a8cb48c46cc4b4aa868c71e50b2203374611"
-  [setup-linux-loong64]="b2ff1739ffe7fa7e2ab0ed995674f3258e0cba8656c1bb46229ad87e3bfba9dd"
-  [setup-linux-mips]="537ac845d22b2e2b7c7b6ee39c2314e0dd7fa80dfbb7dde1066a84ea7b92b19b"
-  [setup-linux-mipsle]="af1ab0d4e9de7fae2575e084daeff20e3322f3bac3b62aacf58c26379bd92c44"
-  [setup-linux-mips64]="584be4be32edf73f8cb5db5c08700a6c232cdf16764468578768c64f330b0eff"
-  [setup-linux-mips64le]="6b2b79b54f81efc02e84774829005756f5e3a60d76b0a68710a969b9987c6a0a"
-  [setup-linux-ppc64]="a9c0e8edd582eabbf257784481e128008de2c62c8638cc1bafd2c75a3d57f25e"
-  [setup-linux-ppc64le]="033defb678509b6149feb2af8d8e3818c10596baa716d585cffcacf1c0bcf0ce"
-  [setup-linux-riscv64]="ae41bf45234a43dc80acbe0701d45d7de230eabb7e243da81783da29e9172dad"
-  [setup-linux-s390x]="ad1050af3bd27ddaacd67a37b82231ad713b3613b333d2268065bbf17c9a761d"
+  [setup-linux-amd64]="ce49183c9d550e88355252091bd768f4d21c1f6df22001afa96b838c8fd50547"
+  [setup-linux-arm64]="16a2cf6508074d79523c84d42678ce9cb593f993942fbb627094e3e85820d733"
+  [setup-linux-armv7]="5a701c8f8444cc9037cefe5841cada50eec464b2239b97fd33052cb0a0e81042"
+  [setup-linux-armv6]="88534d67bdfe35048f2ed4764631146f15ea3ea70bdfc3ee0fd7da7045396809"
+  [setup-linux-armv5]="1fc4ab664c06129603faa4df57330d21fc6cfc80b5d68fb77a1abf1acd392920"
+  [setup-linux-386]="2aea0301c1ce94d4d6652a5ba65f60b11649f8498d71d80b739893507fe813d8"
+  [setup-linux-loong64]="96fbdbb435306b1dcb88a6293bd2768b09509d996a73d6c71632a8b036b8b01e"
+  [setup-linux-mips]="7cbbd79b25e1f83cae9aa1f00857f4e39bdce91b55f295913546d46388378340"
+  [setup-linux-mipsle]="650aa386080c5d4ab4e3c10ff898d1b6192f23ef0d50a164098ad621d723b2ff"
+  [setup-linux-mips64]="522d5387c9c4275915d151626a70250eca28a5db7275908ad4c8b5aa5beae830"
+  [setup-linux-mips64le]="29c8f377e4dcdc4ef5e6b40e10e376699ecad9f863c4131ade8fdde3e903c75c"
+  [setup-linux-ppc64]="1fbe4c9da279b98b551c3543d14e5533952a330f92bf18fa27e42d337a05e702"
+  [setup-linux-ppc64le]="2656fae4d57a227990b46c95d6475396e6b9ce7970fc1771266fd32782ca86d7"
+  [setup-linux-riscv64]="3420b78409a3fa4a5ff1ad7b91c258050df9d0a70ab0550797a31c38c5a159cc"
+  [setup-linux-s390x]="ff0ad6d3b013d024f3e72792505583ef242bcb2b228ee4ae48e72751b40ec8df"
 )
 
 if ! command -v curl >/dev/null 2>&1; then

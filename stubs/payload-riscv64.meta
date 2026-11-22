@@ -1,10 +1,10 @@
 {
   "arquitectura": "setup-linux-riscv64",
-  "bytes": 9459094,
+  "bytes": 9458847,
   "firma": 64,
-  "generado": "2026-11-19T14:57:17Z",
+  "generado": "2026-11-20T16:49:40Z",
   "guard": "movivip-guard-linux-riscv64",
-  "hash": "158c0d000785193c433b189d2543551daae0e1bed9fa8f0d2b333b5b25e20b4b",
+  "hash": "a517f12e76c8fd454abe781bfca7771df6d5d0d4d709df132850176655b756df",
   "validador": "movivip-lic-linux-riscv64",
-  "version": "10.1.9"
+  "version": "10.1.10"
 }

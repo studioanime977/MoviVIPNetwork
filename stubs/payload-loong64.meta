@@ -1,10 +1,10 @@
 {
   "arquitectura": "setup-linux-loong64",
-  "bytes": 9529370,
+  "bytes": 9529121,
   "firma": 64,
-  "generado": "2026-11-19T14:56:49Z",
+  "generado": "2026-11-20T16:49:09Z",
   "guard": "movivip-guard-linux-loong64",
-  "hash": "6f2e1ac47f97823ae7ed39781ea76ae17741c2aa4c92742b87877c376506e5cc",
+  "hash": "aaa04471f51ce019ed465539ce15ef78d7c747ab555987f9860aedd0b5cfaf0a",
   "validador": "movivip-lic-linux-loong64",
-  "version": "10.1.9"
+  "version": "10.1.10"
 }

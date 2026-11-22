@@ -1,10 +1,10 @@
 {
   "arquitectura": "setup-linux-ppc64le",
-  "bytes": 9371409,
+  "bytes": 9371184,
   "firma": 64,
-  "generado": "2026-11-19T14:57:13Z",
+  "generado": "2026-11-20T16:49:36Z",
   "guard": "movivip-guard-linux-ppc64le",
-  "hash": "93c826e38f2865059b6654cd4990d2954a4bbcfa37222fc2af261e9ce91b5792",
+  "hash": "c4ef90b714c5d81926426203e95c8a033a5e9884a909f6ec2f39bb88bf485d2d",
   "validador": "movivip-lic-linux-ppc64le",
-  "version": "10.1.9"
+  "version": "10.1.10"
 }

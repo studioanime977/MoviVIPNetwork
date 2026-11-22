@@ -1,10 +1,10 @@
 {
   "arquitectura": "setup-linux-386",
-  "bytes": 9649881,
+  "bytes": 9649669,
   "firma": 64,
-  "generado": "2026-11-19T14:56:29Z",
+  "generado": "2026-11-20T16:48:46Z",
   "guard": "movivip-guard-linux-386",
-  "hash": "b4e7277437f526de265492f1fe4a8726391636ce0d2c70e6a6607c2231d497c5",
+  "hash": "e4097c16fae0905966916fd98dce2c94dcf2b4e2a252b7a14185a0cae54ae3ab",
   "validador": "movivip-lic-linux-386",
-  "version": "10.1.9"
+  "version": "10.1.10"
 }
