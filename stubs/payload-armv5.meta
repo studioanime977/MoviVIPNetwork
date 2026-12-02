@@ -1,10 +1,10 @@
 {
   "arquitectura": "setup-linux-armv5",
-  "bytes": 9606359,
+  "bytes": 9609188,
   "firma": 64,
-  "generado": "2026-11-20T16:48:56Z",
+  "generado": "2026-12-02T14:13:11Z",
   "guard": "movivip-guard-linux-armv5",
-  "hash": "3b86137a1c7fe544f5f275258ad0313e891b24e42c7e064db12341bee5253ef8",
+  "hash": "094a307e7ebfb5645c3e8d4ff3f12e173d19db41e7c99f6cb711bf08f3bf176c",
   "validador": "movivip-lic-linux-armv5",
-  "version": "10.1.10"
+  "version": "10.1.11"
 }

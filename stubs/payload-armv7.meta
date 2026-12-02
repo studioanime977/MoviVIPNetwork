@@ -1,10 +1,10 @@
 {
   "arquitectura": "setup-linux-armv7",
-  "bytes": 9579597,
+  "bytes": 9582404,
   "firma": 64,
-  "generado": "2026-11-20T16:49:05Z",
+  "generado": "2026-12-02T14:13:32Z",
   "guard": "movivip-guard-linux-armv7",
-  "hash": "f3eb40d249b420936de516ca2a0192dcb304e6e1d812630ad86c014f5a858ecd",
+  "hash": "1a76f722cffa392e04dd469d18d6d73ea43dddee2ae8b18d561fa7274c983e97",
   "validador": "movivip-lic-linux-armv7",
-  "version": "10.1.10"
+  "version": "10.1.11"
 }
