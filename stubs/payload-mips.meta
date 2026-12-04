@@ -1,10 +1,10 @@
 {
   "arquitectura": "setup-linux-mips",
-  "bytes": 9484879,
+  "bytes": 9492414,
   "firma": 64,
-  "generado": "2026-12-02T14:13:53Z",
+  "generado": "2026-12-04T23:07:06Z",
   "guard": "movivip-guard-linux-mips",
-  "hash": "981a6745710b3a9145cbccd91005f826508905a0e1b987ca2b3b80f9e809d9f4",
+  "hash": "38d0f643113803526798c1d41645a80e027545af04c61d783146a5f74dd0003b",
   "validador": "movivip-lic-linux-mips",
-  "version": "10.1.11"
+  "version": "10.1.12"
 }

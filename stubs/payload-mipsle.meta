@@ -1,10 +1,10 @@
 {
   "arquitectura": "setup-linux-mipsle",
-  "bytes": 9421654,
+  "bytes": 9427305,
   "firma": 64,
-  "generado": "2026-12-02T14:14:04Z",
+  "generado": "2026-12-04T23:07:11Z",
   "guard": "movivip-guard-linux-mipsle",
-  "hash": "7f0eee1f68742b53aef2bc4fa7780e4f48ffdc54fa9f5e1e8992b104ba2e97cd",
+  "hash": "77793d5fd90edfec0458ecaf792cbd9b18cab300e599b9356c4bd934dc66f47f",
   "validador": "movivip-lic-linux-mipsle",
-  "version": "10.1.11"
+  "version": "10.1.12"
 }

@@ -1,10 +1,10 @@
 {
   "arquitectura": "setup-linux-arm64",
-  "bytes": 9324258,
+  "bytes": 9332561,
   "firma": 64,
-  "generado": "2026-12-02T14:12:58Z",
+  "generado": "2026-12-04T23:06:44Z",
   "guard": "movivip-guard-linux-arm64",
-  "hash": "546a1fe01556f67521b6cd75b2f0dbb455ee96ae5575cc2c3244870d20ed4f67",
+  "hash": "f3d953e03825c48764f185d5799bdc838ea93d6f959f5059b19c1e6584dbd5a0",
   "validador": "movivip-lic-linux-arm64",
-  "version": "10.1.11"
+  "version": "10.1.12"
 }

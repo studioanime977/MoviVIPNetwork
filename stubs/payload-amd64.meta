@@ -1,10 +1,10 @@
 {
   "arquitectura": "setup-linux-amd64",
-  "bytes": 24859512,
+  "bytes": 24858964,
   "firma": 64,
-  "generado": "2026-12-02T14:12:36Z",
+  "generado": "2026-12-04T23:06:36Z",
   "guard": "movivip-guard-linux-amd64",
-  "hash": "c001e1557e6a7dca89bb2ecaa96594c4a2a6743301f518e66769620c7252156c",
+  "hash": "eca98b9004923cfbd9196c903276aedd92db18df02ed13a0fe4ae002e090dbad",
   "validador": "movivip-lic-linux-amd64",
-  "version": "10.1.11"
+  "version": "10.1.12"
 }

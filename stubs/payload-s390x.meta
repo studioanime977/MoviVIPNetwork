@@ -1,10 +1,10 @@
 {
   "arquitectura": "setup-linux-s390x",
-  "bytes": 9614684,
+  "bytes": 9617730,
   "firma": 64,
-  "generado": "2026-12-02T14:15:10Z",
+  "generado": "2026-12-04T23:07:37Z",
   "guard": "movivip-guard-linux-s390x",
-  "hash": "d1c67e3acd03e43abacec492fc47b9ecce07bd800916138c2125cebe835a43a3",
+  "hash": "c29ae84e990ba3385ea2c751a2e1f6dd617dbbffbde45a34aedc460308fef505",
   "validador": "movivip-lic-linux-s390x",
-  "version": "10.1.11"
+  "version": "10.1.12"
 }
